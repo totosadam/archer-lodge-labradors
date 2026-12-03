@@ -1,6 +1,6 @@
 {
   "heading": "Available now",
-  "intro": "Black and chocolate puppies looking for their families. Call or text to ask about any of them, or to come meet them in person.",
+  "intro": "Call or text to ask about our available puppies, or to come meet them in person. More puppies are coming soon.",
   "puppies": [
     {
       "name": "Daisy",
@@ -10,33 +10,6 @@
       "status": "Available",
       "photo": "photos/daisy.jpg",
       "alt": "Daisy, a black English Labrador puppy"
-    },
-    {
-      "name": "Minnie",
-      "sex": "",
-      "color": "Black",
-      "litter": "",
-      "status": "Available",
-      "photo": "photos/minnie.jpg",
-      "alt": "Minnie, a black English Labrador puppy"
-    },
-    {
-      "name": "Clarabelle",
-      "sex": "",
-      "color": "Black",
-      "litter": "",
-      "status": "Available",
-      "photo": "photos/clarabelle.jpg",
-      "alt": "Clarabelle, a black English Labrador puppy"
-    },
-    {
-      "name": "Hazel",
-      "sex": "Female",
-      "color": "Chocolate",
-      "litter": "",
-      "status": "Available",
-      "photo": "photos/hazel.jpg",
-      "alt": "Hazel, a chocolate English Labrador puppy with a white spot on her chest"
     }
   ]
 }
