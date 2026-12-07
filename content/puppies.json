@@ -1,7 +1,70 @@
 {
   "heading": "Available now",
-  "intro": "Black and chocolate puppies looking for their families. Call or text to ask about any of them, or to come meet them in person.",
+  "intro": "Black and yellow puppies looking for their families. Call or text to ask about any of them, or to come meet them in person.",
   "puppies": [
+    {
+      "name": "Nutella",
+      "sex": "",
+      "color": "Black",
+      "litter": "",
+      "status": "Available",
+      "photo": "photos/nutella.jpg",
+      "alt": "Nutella, a black English Labrador puppy"
+    },
+    {
+      "name": "Nolan",
+      "sex": "",
+      "color": "Yellow",
+      "litter": "",
+      "status": "Available",
+      "photo": "photos/nolan.jpg",
+      "alt": "Nolan, a yellow English Labrador puppy"
+    },
+    {
+      "name": "Velvet",
+      "sex": "",
+      "color": "Black",
+      "litter": "",
+      "status": "Available",
+      "photo": "photos/velvet.jpg",
+      "alt": "Velvet, a black English Labrador puppy"
+    },
+    {
+      "name": "Ivy",
+      "sex": "",
+      "color": "Black",
+      "litter": "",
+      "status": "Available",
+      "photo": "photos/ivy.jpg",
+      "alt": "Ivy, a black English Labrador puppy"
+    },
+    {
+      "name": "Midnight",
+      "sex": "",
+      "color": "Black",
+      "litter": "",
+      "status": "Available",
+      "photo": "photos/midnight.jpg",
+      "alt": "Midnight, a black English Labrador puppy"
+    },
+    {
+      "name": "Holly",
+      "sex": "",
+      "color": "Black",
+      "litter": "",
+      "status": "Available",
+      "photo": "photos/holly.jpg",
+      "alt": "Holly, a black English Labrador puppy"
+    },
+    {
+      "name": "Noelle",
+      "sex": "",
+      "color": "Black",
+      "litter": "",
+      "status": "Available",
+      "photo": "photos/noelle.jpg",
+      "alt": "Noelle, a black English Labrador puppy"
+    },
     {
       "name": "Daisy",
       "sex": "",
@@ -10,15 +73,6 @@
       "status": "Available",
       "photo": "photos/daisy.jpg",
       "alt": "Daisy, a black English Labrador puppy"
-    },
-    {
-      "name": "Hazel",
-      "sex": "Female",
-      "color": "Chocolate",
-      "litter": "",
-      "status": "Available",
-      "photo": "photos/hazel.jpg",
-      "alt": "Hazel, a chocolate English Labrador puppy with a white spot on her chest"
     }
   ]
 }
