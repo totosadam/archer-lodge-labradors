@@ -29,4 +29,5 @@
 /contact-us                /contact                 301
 /blog-1                    /blog                    301
 /guides                    /blog                    301
+/puppy/*  /puppy.html  200
 /m/*                       /                        301

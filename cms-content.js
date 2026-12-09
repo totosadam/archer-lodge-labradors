@@ -27,13 +27,15 @@
     }, 50);
   }
 
+  var slugOf = function (n) { return String(n || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, ''); };
+
   function puppyCard(p, phone) {
     var status = p.status || 'Available';
     var sold = /reserved|sold|pending/i.test(status);
     var badge = sold ? '#8d8274' : '#3f7a4a';
     var meta = [p.sex, p.color].filter(Boolean).join(' · ');
     return '' +
-      '<div style="background:#fff;border:1px solid #ece4d8;border-radius:20px;overflow:hidden;box-shadow:0 16px 34px -26px rgba(68,53,40,.4)">' +
+      '<a class="pcard" href="/puppy/' + slugOf(p.name) + '" style="background:#fff;border:1px solid #ece4d8;border-radius:20px;box-shadow:0 16px 34px -26px rgba(68,53,40,.4)">' +
         '<div style="position:relative;aspect-ratio:1/1;background:#efe4d3">' +
           '<img src="' + esc(bust(p.photo)) + '" alt="' + esc(p.alt || (p.name + ', an English Labrador puppy')) + '" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center;display:block">' +
           '<span style="position:absolute;top:14px;left:14px;background:' + badge + ';color:#fff;font-size:11px;font-weight:800;letter-spacing:.1em;padding:6px 12px;border-radius:999px">' + esc(status).toUpperCase() + '</span>' +
@@ -44,9 +46,9 @@
             (meta ? '<span style="font-size:13px;font-weight:700;color:#a1917c">' + esc(meta) + '</span>' : '') +
           '</div>' +
           (p.litter ? '<div style="font-size:13px;color:#6b6155;margin:0 0 12px">' + esc(p.litter) + ' litter</div>' : '') +
-          '<a href="tel:+1' + digits(phone) + '" style="font-size:14px;font-weight:800;color:#8a5a34;letter-spacing:.04em">Ask about ' + esc(p.name) + ' &rarr;</a>' +
+          '<span style="font-size:14px;font-weight:800;color:#8a5a34;letter-spacing:.04em">Meet ' + esc(p.name) + ' &rarr;</span>' +
         '</div>' +
-      '</div>';
+      '</a>';
   }
 
   function litterCard(l) {
