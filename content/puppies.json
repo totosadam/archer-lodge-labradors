@@ -64,15 +64,6 @@
       "status": "Available",
       "photo": "photos/noelle.jpg",
       "alt": "Noelle, a black English Labrador puppy"
-    },
-    {
-      "name": "Daisy",
-      "sex": "",
-      "color": "Black",
-      "litter": "",
-      "status": "Available",
-      "photo": "photos/daisy.jpg",
-      "alt": "Daisy, a black English Labrador puppy"
     }
   ]
 }
