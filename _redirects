@@ -29,8 +29,8 @@
 /contact-us                /contact                 301
 /blog-1                    /blog                    301
 /guides                    /blog                    301
-/puppy/*  /puppy.html  200
+# Puppies that have found a home
+/puppy/nutella  /available-puppies  301
+/puppy/nolan  /available-puppies  301
+/puppy/daisy  /available-puppies  301
 /m/*                       /                        301
-
-# Visual editor
-/edit  /edit.html  200
