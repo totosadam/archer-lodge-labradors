@@ -3,24 +3,6 @@
   "intro": "Black and yellow puppies looking for their families. Call or text to ask about any of them, or to come meet them in person.",
   "puppies": [
     {
-      "name": "Nutella",
-      "sex": "",
-      "color": "Black",
-      "litter": "",
-      "status": "Available",
-      "photo": "photos/nutella.jpg",
-      "alt": "Nutella, a black English Labrador puppy"
-    },
-    {
-      "name": "Nolan",
-      "sex": "",
-      "color": "Yellow",
-      "litter": "",
-      "status": "Available",
-      "photo": "photos/nolan.jpg",
-      "alt": "Nolan, a yellow English Labrador puppy"
-    },
-    {
       "name": "Velvet",
       "sex": "",
       "color": "Black",
