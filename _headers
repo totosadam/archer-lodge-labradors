@@ -12,15 +12,6 @@
 /photos/*
   Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
 
-/content/*
-  Cache-Control: public, max-age=0, must-revalidate
-
-/support.js
-  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
-
-/cms-content.js
-  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
-
 /sitemap.xml
   Cache-Control: public, max-age=3600
 
@@ -28,8 +19,12 @@
   Content-Type: text/plain; charset=utf-8
   Cache-Control: public, max-age=3600
 
-/admin/*
-  Cache-Control: no-cache
+/edit
+  Cache-Control: no-store
+  X-Robots-Tag: noindex, nofollow
+
+/edit.html
+  Cache-Control: no-store
   X-Robots-Tag: noindex, nofollow
 
 /feed.xml

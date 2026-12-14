@@ -31,3 +31,6 @@
 /guides                    /blog                    301
 /puppy/*  /puppy.html  200
 /m/*                       /                        301
+
+# Visual editor
+/edit  /edit.html  200

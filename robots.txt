@@ -1,7 +1,8 @@
 # Archer Lodge Labradors — all crawlers welcome
 User-agent: *
 Allow: /
-Disallow: /admin/
+Disallow: /edit
+Disallow: /edit.html
 
 User-agent: GPTBot
 Allow: /
